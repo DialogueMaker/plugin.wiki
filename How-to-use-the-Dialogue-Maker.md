@@ -71,3 +71,5 @@ This button opens the NPC-specific dialogue settings menu.
 **Back:** This takes you back to the NPC dialogue list.
 
 ---
+
+If you have any questions on how to use the plugin, you could shoot a DM to [@BeastslashTeam on Twitter](https://twitter.com/BeastslashTeam), message [DraconicChris on the Roblox DevForum](https://devforum.roblox.com/u/draconicchris), or [join our Discord server](https://discord.gg/8CsY3ut) for support.
