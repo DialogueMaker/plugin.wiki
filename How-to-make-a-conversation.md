@@ -133,7 +133,7 @@ Here's how we do it:
 
 ![](https://lh3.googleusercontent.com/YiEwbVM3rFg-p2G2F65htVB9toiDmD7Qcn2wSitmxEYgF0JhhJIkT5Pl9KfZ-om7I10tP1oqQv68nktLoDNKSstqefiuoNJkZM3dCuA31KTPRxL9mNQv7fttLurShcZES0xHnwQFbSChFnqFUt5rNjQVxwrxvqIFgwDwqUpn0YyWDkAcM0JYwiQb4YgEf-4Ldqwdv-Ex2zRn_vugqnPitjbDJqxWQDshqObSoeoKVFC4iGawBNJbc9-tAj9Vp3Xv3Les_9c54L5yE-CJh1Hlc-js7akaMahsMLp_5-CZ7N560BoCEavHeKD0n-E0Enhi9bVpU0Zj8z9lNYLrWDV4_GWCXy-74e5CT7ShJ16cpwpZqnY6XW990isP8srHk63VlUpWK4Pf5XHnZVKrRrelegA0kPQj6Of_dOjcBiI7bAL28gSHIO96so50zpIG1_Sxq6L1SDzKc9TlsgZhbxvKW0Qd1c-ddKl88WG-e0AAwL06PEXr7WMIo6QlNatIcUmfUrNLQ9L9D9VAmCAQ_nyF6VFLWsZyItIA9tsvwWnq6FJfFnrgKYhZUx0XgrByplYr0-6dhcwNgRsm5jRn1Effzv9mXa_Q59gBGXJvytcQBjqK4f12wRXLQZNmFpFS39bZ7q6GiBWHjwjdmSATW3sDP-Pkivx-qwvRF2atEc64YPAYag7AWOjEA1dDOmzIMyLOiwhs4-Jag-FuZFJ37PPYnn7R-agSnuw6gWE8Uy4OxMVe5Bdxp8WiFRQ=w1000-no-tmp.jpg)
 
-6. Now, add some response text. How about "How are ya?"
+6. Now, add some response text. How about "How's your afternoon?"
 
 7. Press enter to save!
 
@@ -149,3 +149,55 @@ Great! We've added a response for the player to choose, but when the player clic
 
 Now, let's check out what happens after we click our new response:
 
+![](https://lh3.googleusercontent.com/e-lCC6CBilBqOFfkN4n29yAA_fXIzWlvH6JbB9TNvfqklqXIYS2xRWNiJLFaKsA4m6oQoMr5_WCFJbuhSg5nXosIS1K_78LZKHEKmC5P_yT76tuB8mACVCXIOdD7A0KxJC1QUnDLTj2XmKJ_wZqApRSrc4P4xa8ZGgRbnp2qicXXjXZwulxWaas4Sg6VEHFTwQzNlh-q6z5AkOPgyg7i2i9ZLGtRTFrnpO2Bf-yOFnejAr2J3K_3fmjgIS16AdWt-ClPNjBuAbFNmhzIf6-cN8LuQYYKIf_e95USsPXwiL597OC2TWOf2sWS6upSE53CFyUfbqJVWZh8L61Sv_uEjfjFyfjrcTLr28l-9CaedhW-Djdh8eIbFQlSV5litLNOUcsYYGjX4exppFxCyvqybQ-vX6UEzJErDOzgBkBfLhZJDqpxhuFL__4LbtVjG7EErbJbVGRsdSk-250HhpSOSr4J2ZXYam9_RjJ4eSFoE1oQY3RjZNKXt7uUy6OMCu9VNPS4XdMHB9T7DDcVyILXJCLz3RDUa1O26DehvbWRL8cknaNUbJKMwak1jTTAKt9xm6SJ8ml1yF_EmKurDh4mvQB82ofBQ7IKT2XrQ93EMU-aLmgIfXnhOiRv0D76VPaKtOesk6hL5EDsRiiY1yBvLtBLSCTBvM9Y1VizpTYPkvHk4vZRk_4MRw5ezOy6bPBGsmRpNkySr8x7UolFWjtT_2H1Lbzd78EEyY1RuoVcDIaCRL5dQH3YZRA=w1000-no-tmp.jpg)
+
+Awesome! 
+
+...But what if we come back to our game in the morning? No matter what, our buddy always has a good day, so we don't have to do much to his response after we ask how he's doing, however, our response has to change, as we, like him, know it's not the morning.
+
+As always, we have a solution.
+
+# Adding redirects
+Redirects are a neat way for you to shift priorities. They'll be helpful in our situation because our buddy doesn't have to change his perfect lifestyle. So let's get to it:
+
+1. Select the NPC model if you already didn't.
+
+2. Open the Dialogue Maker if it isn't already open.
+
+3. Go inside our first message's children by pressing **View**.
+
+4. Create a response for the player by pressing **Add Dialogue** and then right-clicking the priority number.
+
+5. Change the response text to "How's your morning?"
+
+6. Enter the response's children by pressing **View**.
+
+7. Create a new message by pressing **Add Dialogue**.
+
+8. Right-click the message text. This should turn the message into a response, and turn its background blue!
+
+![](https://lh3.googleusercontent.com/CvYh7YT1MhvlfGEQut460jgWiXGD1hwd9YgN9CW-jIN3qDsuEpO8_YKnu5MpqKtWwhhFDhFqIsMLTwBePbFikREiWTY6tjyjnvUyZrV2shabkqrJY-j_fr_XxVgbpjar0KwfGB2v3DcYoDyEeso0YyqbbH0W1c8HcVTxslNYpXBayDc9x0L-jC9oXIEiTyJXUGM7_XpCMKY_EfKpeBoit63X4m2ftZnLHJdgwUojTr7OmaK_50BbaqDtP9a5ULBVLGMJyC4XLn22QPoP0ZNlNEi_Q-cbAxQKiLmgqHbV215CI27k2jns_m5Z5Fgks9zrqKKtnSClE3Ibq6EMuJJmZ0m0n3ioswnIXoXTFz9aZOVtZ0ShO82OPEuVLPI4LX6zOFFtvIHJVs9oEQ9sU-HQumk4KSEoJXT5kFTObZqesj3EnEZwYv6JlntdKMyJIzbW0fEKP8rdgxD_xYdQpoypxp7f8Z_HX6xrGHcU1r8L6ULfbTRix7cXN_okpRE_ZiYxC56TyxnOqks2UHBd_CmupARai6N0hX70euXiXL0KhBi757c5uOZiwA1AY12C6M2s8MdA6kgxFtzexaE_rjj9AySGq97j1hvJl_Oo77cAVKdWOzFP35M1v-2BeY06yG_INiaWe6WitHgm2BSsmJYF6s6FNmADlA7_T5ZlwuOpxI57pjvvfzzu4KTRVJiYllh2vP0eWZP0xII2A0UXUV_CkUFA8sqa_Xe48FCP_uSp11hVkLvk4230ZtE=w519-h285-no)
+
+![](https://lh3.googleusercontent.com/5QRodCq64SJLj3Qlo70iTnLpx6f3wqx29DtwFZk_YJcJehFGDBpGIqDcUrbx0T4kKN9Z_8kmzUIXBCJA8FnBLggvg1gI5JwciqWpdHP_n0Jq8FO0XpIQPbSZ_7X4fGWTofFAHsF-W6ZjffAFyb6kLjmyq04LQIW0l-Tuzhf8u8HjxaWMEREvFSjLz_UYf_MQw3xRUVRHr-Yfu6wTlo-U1upPFVUGKEMNs5en8eSG5nh1L_l6MnQTSc6UqAx2BqQmVXzY9Tvp6GSU8vcbh2b7W3potR_d00ZViawjy0xuIuk22dBJbFyVvM4Q9HiZw3dCnzrYAnqU8iKEGrN-oC01-1Apd-kfekOUZ3y75__iliQdODDDiAz1ULFwZtcRr-n2LxbAS1F8hvchm-CgiBDQTDCKDUDK1ySLTvmsH-NEGl1eT_7IELI19GbeQgeEs7Ef9uY2PGUNbKZnEDmf4ftwZp25aakmiJ5AQRkNaANU7eEVbNWYPrV6T4kkraFT_3pCg03n7KymY4_P4AMjspuPrDVxIHOuZk7FrmFCf5oOceDo0YrP63NnzQUcOgVwofldTQs79EtQf4u_IAecjWboOvaciZNmPH_56msLfVq1WLHnGdgJDSAHYuVI4VOadEFZkCEp-RM6ViWbULmhaAqScyToMoVmmwo0tTj00wcuhjEL9SHR4KNsh1UJIoF-_dINto3TkWYuRIj0MPt6VX5CiEnY70U9ZZhNV-P4RVWlIf_YrTrf63gcIIk=w1000-no-tmp.jpg)
+
+9. Left-click the redirect text and enter the priority number of the thank you message our buddy says to us when it's the afternoon. 
+
+**Note:** For this tutorial, it's `1.2.1.1`, but you can get this by combining the viewing priority from your console's output, adding a `.`, and adding the number of the message you want.
+
+![](https://lh3.googleusercontent.com/yJqoFJ-Hmu7aWWXyNpIus_y8993L3QvQ3uQiIhAa6Kt_Hn-mzGB-xC3bpR-H4q2T2H2j9eKLxA8_Vyf3hqh0oQ0wcoTEJQffeTbkZPfwBLWOtv2bVdcb8vsT_7mKam_flv6aIniwvM1rPihTM_GxubDNXYEjGiAQO-bU1obtnMD_jBi-1kGiz_MWriUA9hjgS4rl_kKTwCNdQxSjUNvJND8xBgszAj8UZALrPo3KUI9tQDfUVLjHDSRkjVsflDIHIzZUFYiYvDszqJM1JOumUZijtWHogKLtnyZybwKqWdWbRFP4WXHA9NH64mtgHjhUPEs2RdnRX-V5BET6dzS4YriWT_eOu_xjWYD4Z-d4fxTheN0-GJf8cUgqJC1IAlvKOL6iuZOyFhhk14YTMB9erVZtSskqlfMvIH-Vc7UhnBHiCbscWtr3sfMoJ8wXm9g3oBLV0Cxnzl7nXAn7Fh8YNOXVGE6lt6nJTsfPG8_OrDjQRmpIBvf20Ih3AdnDRQ-TmNNa0ZQ4pdL2J5Aog03pUzkymqnxhJbcOWoHkEWjjCv5M--k-N4uktr8j236BVob0TsXKH1yDBz844EbMjolGZat9DA_HbAipuw_tqKXTSr8ZBZHt-dSuYcw4k8mThhsDUMY22Xobfu4ZbbDY03Q77uUDYS2pTn3M-sREx80EfBcZmioNKwbmjTqzw5ELQC9oV1LQjepfsQVdLWFCZYbY_ja9t78ADWnvvVw-ExPlKx2fhheB0BCYjc=w1000-no-tmp.jpg)
+
+10. Press enter to save your redirect!
+
+Now, it's time for us to wait until the morning for us to test if this worked. Good night!
+
+*(10 hours later... ~~Let's imagine I didn't just flip the sign used in the before action to save time~~)*
+
+So far so good...
+
+![](https://lh3.googleusercontent.com/iRWyq0A35uXogxvIP6yeEjy3Jy8_qtgjmr10RQfkRiZmwbkOiGrxlB55eC1ZJQ0jL_dEaEcFt1cU7jCk4mzVGblLyVphJ5TfAAbpB3Im_xtkTwIK8XDbLwlWjtu3Qj72n2iNMl5-MLlwCCjcIrHzeK7cRGDuNG80irNkqaN5xvTDCZcKaQSqzp1aJXuAplF2WJ0XlK1a47Y1sZShfOGYYrfZ3s2816aoy0dWrWyAFkdNbUGUZlnjFsZ5HvIjS0nWlq15svH6p1QU5xcH5Nf_igH2BHVAzyVi6o3y43zIdcbfYyoOX5vW1YhtmSs0h-Ei4_PM5Z9CTVHbMN_bHm5DIanXMUkQ9T7IW8XsGwGaO8TfCvx9tAznpEFevfrSLaSikb0cWfqogUzKgABjSgamyWv4y0IvH3yrCYm0zEA9SpINVjzSUNbCyGBYEh5v4GnI5WdM-cNVkTwK2N8s0CDCnUkxsTTXrJQSpkwyUmz6Q5pxNm2lQSFqAtWyMdCB0DCiOWuSv07CXb9AVPb4gkAYl4rltssTPRceZFASbhWT7Bxg2AQxUVdqt2Bm3rdAfk4kQKh3CPP7zy0gOscjdm3ouhnjq9PXyRtY9Rk0J5joV33ufPdtuaM_YzkQPoZAXz1h9xJ1Msf6hc2QWuxfkcqNSdEJv7aaYMOSeunJCUOTpHmCu5Jhe00Hx0Qyx8hBBHBimMdhIeaGiEHviQ-UW6pN6Z-slrlSoEkL0w7KNaC6SvHoGds7jFR_VDI=w1000-no-tmp.jpg)
+
+We did it!
+
+![](https://lh3.googleusercontent.com/-5rYnL0LQc1abJE4UciXiWlokqPvYgwcqfIgDZxn-1ddAEzLc_xJCL-H8VAPQVYeixtOhDGdZ1g5kvYhBo1xfJNBg6ZKBWPW4Oc-LMszzx_Zb6Gic6Cmawg-WosaCrFoAXVe1LZR12KgRd9RC6y_VNHNm9R4WsiPkYzI74Vh5pynGXEmYAuJEI28XiSIavnuDFDKMEfdO2wiRVudghm-Q4G4FKa_vi4Ie1y5lB0Ws3_t_Qag-xgcKyMuPPmO-nf4NIewCa1j0Mz5Vx11bnSwd2EEzFtnCO2rQWx3_0eOgb5HVt2wbAsDYjwiAHlECI6dAdEPsDj7xkqH4XqJUabDQdQaAXdJTyhHW6A1cDcYxW2DidPDdj8LFbRpDupSq1LLMAFWxinabnIPtN18I8xvBtfTwZRy9wPfG380-Bo29RAEW3ln7oW7OiiZqtrDbOtt2weGcdGjSe_sqGLX-T8iwi5uVUZXG_06RAOo5pd89vvcxRgsmoUBjS8QINv-RuZfkdV1_7Es7zpBG8R5pie-gSiTURQoNvDs0aBWxlDd9_-2pholjaW19bZXwc2riou9Ghr3kXNP9ujGYEBQTfxrB0rP0HoJQgWBJj-Khb8PJCaWIcvaetWnCC3D0G3fir-yhtwgS2qocrZDBohBpd_ev_sCNn4z64tu6PD77TYaTvp4WG0rDNdNlr-X_G9t5LNKUF-DMezzlDBomUF5Pe1_-7GIBnYblVvg0LDXdnxmMZtH9-acTlJMhMI=w1000-no-tmp.jpg)
+
+Talk about a "one-on-one" conversation.
