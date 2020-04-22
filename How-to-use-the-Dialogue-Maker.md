@@ -58,16 +58,6 @@ A confirmation box should cover the message asking you if you want to delete it.
 #### Adjust Settings
 This button opens a script containing NPC-specific settings. There are comments along with the settings that explain what they do.
 
-**Prompt region enabled/disabled:** This is the toggle that causes the player to automatically start a conversation with the NPC when they touch a part specified by the button to the right of this button.
-
-**Conversation timeout enabled/disabled:** This is the toggle that causes the conversation to end after an amount of time specified by the TextBox on the right. (Note: **Don't type any characters other than positive integers in the text box.**)
-
-**Speech bubble enabled/disabled:** This is the toggle that causes a speech bubble to appear over the part (or "Head") that you define with the button on the right. The player will be able to click this speech bubble to start the conversation.
-
-**Clicking enabled/disabled:** This is the toggle that causes the conversation between a player and an NPC to start after they trigger a ClickDetector that was specified by the button on the right.
-
-**Back:** This takes you back to the NPC dialogue list.
-
 ---
 
 If you have any questions on how to use the plugin, you could shoot a DM to [@BeastslashTeam on Twitter](https://twitter.com/BeastslashTeam), message [DraconicChris on the Roblox DevForum](https://devforum.roblox.com/u/draconicchris), or contact Christian#4992 for support.
