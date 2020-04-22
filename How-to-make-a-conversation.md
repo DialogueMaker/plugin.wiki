@@ -64,7 +64,7 @@ Nice!
 
 We use conditions.
 
-# Using conditions
+# Using conditions to prioritize messages
 
 We can use conditions to make messages not appear if a criteria isn't met. This will cause the NPC to say a message that has a lower priority!
 
@@ -112,3 +112,40 @@ Yes! He now knows that it's the afternoon.
 ...But this isn't really a conversation. Only one person is talking. 
 
 How about we change that?
+
+# Making the conversation interactive with responses
+
+We can use responses to give the player options that can trigger new messages, redirect to messages on a different priority level, and run actions when they're selected! For this tutorial, we're only going trigger another message.
+
+Here's how we do it:
+
+1. Select the NPC model.
+
+2. Open the Dialogue Maker if it isn't already open.
+
+3. Click **View Children** on the second message.
+
+![](https://lh3.googleusercontent.com/utaECzjetCgDyq0BxjrOlD3WoUtEZyhLA7wQYTIovOFJasWdd4V-1FDzrC2J9nGwfAu-UkkMQutbuWyvrXBl1pOFkR0UsBd3eu7ybVe9UM7cPrUR6VsPdcGhp-E-xxYiCCfjyPosnDrJINwwgHrhukLMe26t1HwF8cFefsd9lziI1O4A4wmtYxTXHmDQ8vAbK9uFV9bEAv_RRfxlHZrIpBGu_GZtz5EOUq6FduDCd8-kc948IRjh0L7K4pjpFHwTTSr_XAFeqpK9jyh6ZI3WKveDRLZwFSWorZ4ULPA7sGKCAcTTSaC0_x-kRq4eHXiNq0TltZ9vIGOpVy7wYBXZ8qoFPT8L5dFiBnSDeiZuYvAaAzqfqVAIg8zZXKA4JcmdfCtKLbrXEpNM71MTvObUHwfA8xz8KpmwGKRBSx8b7DZbvYjqJCrsUbprGL1pnrGc9BmQFEzZGPrYt6t7Qgku6FajEu-MLRUL8226CrBE8_hs9mt02CM2qgd7h5SQvaaP4ix3Eh3PObiOwRqsWjfCbnWo672ifete3riOFPTvRjYO6tPWMIY-eBkmItipRhceauGaDUF_fPR0hf7BC-v4pc2Nv6r0JwD6sKP_PMbNbHMmN0fpcCn-Fp8EreXZhn_clAij0ZCN2ssBWJYC7FAwKvF90HMPOAHuXgbZmctptotq9UJs42ahu8hFhrgCLfcmHwqPzXRRUkSd2qB3oM9TN1GDh1a5raRPSjBUI2k_VQNSL9tkd_xS00o=w1000-no-tmp.jpg)
+
+4. Click **Add Dialogue**.
+
+5. Right-click the priority number of the new message. This should turn the message into a response, and turn its background green!
+
+![](https://lh3.googleusercontent.com/YiEwbVM3rFg-p2G2F65htVB9toiDmD7Qcn2wSitmxEYgF0JhhJIkT5Pl9KfZ-om7I10tP1oqQv68nktLoDNKSstqefiuoNJkZM3dCuA31KTPRxL9mNQv7fttLurShcZES0xHnwQFbSChFnqFUt5rNjQVxwrxvqIFgwDwqUpn0YyWDkAcM0JYwiQb4YgEf-4Ldqwdv-Ex2zRn_vugqnPitjbDJqxWQDshqObSoeoKVFC4iGawBNJbc9-tAj9Vp3Xv3Les_9c54L5yE-CJh1Hlc-js7akaMahsMLp_5-CZ7N560BoCEavHeKD0n-E0Enhi9bVpU0Zj8z9lNYLrWDV4_GWCXy-74e5CT7ShJ16cpwpZqnY6XW990isP8srHk63VlUpWK4Pf5XHnZVKrRrelegA0kPQj6Of_dOjcBiI7bAL28gSHIO96so50zpIG1_Sxq6L1SDzKc9TlsgZhbxvKW0Qd1c-ddKl88WG-e0AAwL06PEXr7WMIo6QlNatIcUmfUrNLQ9L9D9VAmCAQ_nyF6VFLWsZyItIA9tsvwWnq6FJfFnrgKYhZUx0XgrByplYr0-6dhcwNgRsm5jRn1Effzv9mXa_Q59gBGXJvytcQBjqK4f12wRXLQZNmFpFS39bZ7q6GiBWHjwjdmSATW3sDP-Pkivx-qwvRF2atEc64YPAYag7AWOjEA1dDOmzIMyLOiwhs4-Jag-FuZFJ37PPYnn7R-agSnuw6gWE8Uy4OxMVe5Bdxp8WiFRQ=w1000-no-tmp.jpg)
+
+6. Now, add some response text. How about "How are ya?"
+
+7. Press enter to save!
+
+Great! We've added a response for the player to choose, but when the player clicks it, the dialogue box will close! This is because we haven't set anything to happen if the player clicked it. Let's change that.
+
+1. Click **View Children** on our new response.
+
+![](https://lh3.googleusercontent.com/T65MKesvA9f9G1vKygSNDdckIpCOZjCL3VfcXmcCf5ZzJLfWfHtr6naGe7TrY5zjUq2U_w-a9C7QEpaINPw8Z6r5HmOJ2Wz-e2s8GqoitdMPzL4mAuOKM0pFYsUwDky0zTocAumFV_Cz1Hn9dSkhqCPEsfMtnXxUPvhXa-lGqO91mUTSwNYR8BXO0v5JTD1_nJqymEKqjfNqbh0LbwXwzOy7meeh3QXXMQb0vFuI5CNmUqsahvJN7_wuuPiVj6l06I4JUF96ZKXEvOyYdUBLndoIjnXOS8Nt2QIhKq1Q-MpBgygR03SfUdcSgGSwuVTSLHHKZOgxpyddkp8POXuiHJEFG7HhT276GFhcibihqxF67Mt0qxcN3VFhMGZrnFKcLScLhtK3mWqFduYK490hJvdFQyDGt0SVO5WFZWtHPvk6CiFSy9CvLpzHWDlEI2s6aF8HnfZU2IchAeobIIYVxEQr7HG0APVuAHRCxe-qLO8HCO8DEW8dRFwCbDV8M2W157AeIQumPi0OWjUX44anKUkFICzS02t7Mdlt1ogzdFiYmXTGZBmS43HPvhWmFKC3IUJt5dZFYzS5Uhlv-MWfcW5_xE8VQI21nA13VIjUnYpJhe0tK2kg6J7wpQ0bko131FhW9YxMFshXLXk-yqpaJ7ilwKyTH4-Upd1iKrEi5KnW82vzh03ODZKX49DhxA9P8VUGM5RWJAKkrOJN0Jrrg4JQgemMhettfDoIT6g_HnuXM9ih6bLjjmg=w1000-no-tmp.jpg)
+
+2. Click **Add Dialogue**.
+
+3. Edit the text for our buddy to say something when the player clicks that response!
+
+Now, let's check out what happens after we click our new response:
+
