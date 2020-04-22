@@ -56,9 +56,7 @@ A confirmation box should cover the message asking you if you want to delete it.
 ![Deletion confirmation box](https://lh3.googleusercontent.com/ue8u826kPonKIRHtYo28J_nMevrBGdEWSCjG1-Mp87TzwL5Z_mhiWGL8zpdrGpMf7hQtkFdgYVqI2aET1yHciFIayrkJtI3Pry0IIsJpHeIiiIqZX30mokbmjd6gRFEOhVZcK36NjA=w519-h280-no)
 
 #### Adjust Settings
-This button opens the NPC-specific dialogue settings menu.
-
-![The NPC-specific settings menu](https://lh3.googleusercontent.com/ivnISDtldaNWFjkTLjM97oz7W6F3V8qzdstQ18ivpHmiNO_M6UK62bPboZjRMOi0HKc_URxM0bGpf8B7uHQ0TZopgWwSff_kZD-Glp_vHLW8JTTSe3XI1xWfmqZLmq8WAshsNwE2rQ=w517-h279-no)
+This button opens a script containing NPC-specific settings. There are comments along with the settings that explain what they do.
 
 **Prompt region enabled/disabled:** This is the toggle that causes the player to automatically start a conversation with the NPC when they touch a part specified by the button to the right of this button.
 
@@ -72,4 +70,4 @@ This button opens the NPC-specific dialogue settings menu.
 
 ---
 
-If you have any questions on how to use the plugin, you could shoot a DM to [@BeastslashTeam on Twitter](https://twitter.com/BeastslashTeam), message [DraconicChris on the Roblox DevForum](https://devforum.roblox.com/u/draconicchris), or [join our Discord server](https://discord.gg/8CsY3ut) for support.
+If you have any questions on how to use the plugin, you could shoot a DM to [@BeastslashTeam on Twitter](https://twitter.com/BeastslashTeam), message [DraconicChris on the Roblox DevForum](https://devforum.roblox.com/u/draconicchris), or contact Christian#4992 for support.
