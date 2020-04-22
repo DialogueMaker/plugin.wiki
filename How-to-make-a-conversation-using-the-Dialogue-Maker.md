@@ -1,4 +1,4 @@
-This tutorial will show you how to make a basic conversation using the Dialogue Maker.
+This tutorial will show you how to make a basic conversation using Beastslash's Dialogue Maker.
 
 ---
 
