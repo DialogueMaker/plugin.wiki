@@ -34,13 +34,9 @@ If we were to play the game now and click our friend here, he would greet us wit
 
 We could tell him our name by setting a message variable and embedding it in the message. Here's how we can do it.
 
-1. Select the NPC model.
-
-![](https://lh3.googleusercontent.com/ywAUC-SDX5xCbZUjHOAbme6xJU6J3COKkKGmaWL27jZ9QIBYD4JqFn0IgVN25oyGUFETVdxeQsEYaEldpmmS0yLAzFW0uwIMh0nmlCb-j23kfbpKZV13XrrwqWG87P2WCrJL26VochxnGz6eFXWzGcwbD50YP5AcweQe7Gh1vrKUeWnZnfgEPNTBOQ_Kxv2FAHVxG7bKN5nggrwK5X-E3-snpo3WlmdV0HkYrf5s3sdTWtbvyfqLXXP3npzsLKi28ADJyrqlFVtqwgovCEt1zzwT5-pTR0VTdg-rnzVe1bo4tWn59L4sihTI-rPhz-z7SqvBfosZJeCUBOhM7Jzeb1zl1ibY29j9wL_tQSa3xpt4q3dJpbNKeWwtzpxDeVvPCtn2QJxrXDRRY3bJw5bKIH6qErYDIexpNvUz231kJ7WGK1PjHLsEVTpr4AIl7d5TvSiSsmvtMkYQnQbKU3hQwB4fSwe3wVBmjPr5ejgMvNMoKfKq27xZ_MlgQnj409-i_KEzHbLgC90Wk5cpgp2iq2npMagON7A5OPj8w7XueV_PsrgXQNdYhKV155KiTnm1hfseArHgl1B1pPoRM2YP1Zh2byoGZejSv-drO0RNP4EJp2T6InfLEWH0PJRRMQDFR3L56lKqM3E4RNPl7oAitQ4K0fXA1X8Ot5hAg1xv7RT1frXeGEMc3s2qEYHLv6R47qQjYVDeAZBnZkfj4luVZumOxadLNG6UJ1996wY8wg63PLYzIfi-v7s=w1000-no-tmp.jpg)
+1. Select the NPC model if it isn't already selected.
 
 2. Open the Dialogue Maker if it isn't already open.
-
-![](https://lh3.googleusercontent.com/c6YVvAcpOgfEcRBbnML7y_2hz0tsMlsIWT3DTNb3oAy3YVFBQg3ylJ0gt4UoWdydDeii0G1DYwhZgpvCF3dHjzmdQ33V9d0QQPsqSrqLsPnbVE7qTBlKMbOedE70W_BLE07V3431y7mKTnEb1jy_FPq_jYUUrunWFgzrixD2aKTN5SqgxSSueAxyYlpHX5CIgb2doXegvc0slGqmexyJ29JhTUEJb-x83bzT0OQpABBEotZrYUqCOBqTxtpj1pn5Ontdm_abOMxLFW5HIqNEAgJ90EmrF0HNFSyFGQH7eQun0R1vrlKPOPx3zDGFrIczUcyHQnRs9ZwA1j56lc4jJmgY_cpZjy6J8fPtxW5diQRPtnqQHgI0gPW8dqP9oX81ibw65A-vns765mA8LwZLsi0RhwkKB0hnxkjaC8NJ6qYAVxFmR_J6WdCV-dVTe7EPQzwdECspUCzChh78AlV1hXxzmxMXdqRhl0g_1dGDegHn1CiLlb4vz64TzrTnI9fvY9j_Q7yXk-i3_rBeYKzSRNHAkSgS3Q9JsHtBzMHNsFFhJjYKxc6pM6lYmBSuaVySb3uXnsECtEyaYRzHRxojc492CHXICPq9QmdECkugUf2FSVJ6-xCBCfOe7tGJHBCGpN0FYBVPm3q5N_400wjQLJrBDoKpPD9g_uWCDiu7Pn2OSe2MeWJQ6VR9-kzj8vv4wNY560pxgbO14op_I5X9eOjWfEqKJvhjGPkKdRdRo19ZzOAwoUJQEVs=w1000-no-tmp.jpg)
 
 3. Click the circle under **Ab** ("Action before"). This should open a script named "Action".
 
@@ -70,7 +66,7 @@ We can use conditions to make messages not appear if a criteria isn't met. This 
 
 Here's how we can do it.
 
-1. Select the NPC model.
+1. Select the NPC model if it isn't already selected.
 
 2. Open the Dialogue Maker if it isn't already open.
 
