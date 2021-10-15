@@ -1,1 +1,1 @@
-If you have any questions about the plugin, please tweet @BeastslashTeam on Twitter or DM Draguwro on the Roblox Developer Forum!
+If you have any questions about the plugin, please tweet @BeastslashLLC on Twitter or DM Sudobeast on the Roblox Developer Forum!
